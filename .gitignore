@@ -1,6 +1,10 @@
 # Large data files — not tracked
 spectrograms_db/
+spectrograms_db.zip
 checkpoints_db/*.pth
+
+# Temp screenshots
+images/Screenshot*.png
 
 # Python
 __pycache__/
