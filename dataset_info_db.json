@@ -1,0 +1,48 @@
+{
+  "version": "raw_db_absolute",
+  "num_classes": 10,
+  "species": {
+    "American Robin": 0,
+    "Carolina Wren": 1,
+    "Northern Raven": 2,
+    "Eurasian Collared Dove": 3,
+    "Common Starling": 4,
+    "Great Horned Owl": 5,
+    "Grey Catbird": 6,
+    "House Sparrow": 7,
+    "House Wren": 8,
+    "Marsh Wren": 9
+  },
+  "total_chunks": 23899,
+  "feature_shape": [
+    1,
+    128,
+    216
+  ],
+  "value_range": "absolute dB (librosa power_to_db, ref=1.0)",
+  "thresholds": {
+    "pass1_silence_db": -30.0,
+    "pass1_silence_frames": 129,
+    "pass2_sub_passes": [
+      {
+        "name": "A",
+        "mean": -30.0,
+        "max_db": -20.0,
+        "ratio": 0.01
+      },
+      {
+        "name": "B",
+        "mean": -28.0,
+        "max_db": -18.0,
+        "ratio": 0.02
+      },
+      {
+        "name": "C",
+        "mean": -25.0,
+        "max_db": -15.0,
+        "ratio": 0.05
+      }
+    ],
+    "pass3_second_half_min": 12.0
+  }
+}
